@@ -5,302 +5,567 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <title>サンタの旅｜第63回熊工定演 ゲネプロ無料見学</title>
+  <title>小・中・高校生限定 ゲネプロ無料見学会｜第63回 熊工定期演奏会</title>
   <style>
     :root {
       color-scheme: light;
-      --paper: #f8f3e9;
-      --card: #fffdf7;
-      --ink: #28372f;
-      --spruce: #12382f;
-      --berry: #8f303e;
-      --gold: #f4d08b;
-      --line: #e8ded0;
-      --muted: #4f6056;
-      --serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+      --bg: #f5f2eb;
+      --card: #ffffff;
+      --ink: #1e2d27;
+      --spruce: #11362c;
+      --spruce-light: #1c4d40;
+      --berry: #8f2d3c;
+      --berry-hover: #73202d;
+      --gold: #dfc083;
+      --gold-soft: #f7ebd2;
+      --line: #e4dfd5;
+      --muted: #55665f;
+      --serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+      --sans: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, "Noto Sans JP", system-ui, sans-serif;
     }
-    * { box-sizing: border-box; }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+    }
+
     body {
       margin: 0;
-      background: var(--paper);
+      background: var(--bg);
       color: var(--ink);
-      font: 16px/1.75 "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, system-ui, sans-serif;
+      font: 16px/1.75 var(--sans);
+      -webkit-text-size-adjust: 100%;
     }
+
+    /* ヒーローセクション */
+    .hero-wrap {
+      width: min(calc(100% - 32px), 1120px);
+      margin: 24px auto 28px;
+    }
+
     .hero {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
-      align-items: center;
-      width: min(calc(100% - 48px), 1184px);
-      min-height: 456px;
-      margin: 28px auto 24px;
-      overflow: hidden;
-      background: #10392f;
-      color: #fff8e7;
-      border-radius: 24px;
-      box-shadow: 0 12px 38px #17352b19;
-    }
-    .hero-art {
       position: relative;
-      isolation: isolate;
       display: grid;
-      align-self: stretch;
-      place-items: center;
-      min-width: 0;
-      padding: 36px clamp(24px, 4vw, 48px) 36px 4px;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      align-items: center;
+      gap: 24px;
+      padding: clamp(32px, 5vw, 56px) clamp(24px, 5vw, 60px);
+      background: radial-gradient(circle at 82% 50%, #1d5244 0%, #11362c 58%, #0b261f 100%);
+      color: #fffdf8;
+      border-radius: 24px;
+      box-shadow: 0 18px 40px rgba(13, 38, 31, 0.14);
+      overflow: hidden;
     }
-    .hero-art::before {
+
+    .hero::before {
       content: "";
       position: absolute;
-      z-index: -1;
-      width: 78%;
-      aspect-ratio: 1.46;
-      border-radius: 50%;
-      background: #f2e3c6;
+      inset: 10px;
+      border: 1px solid rgba(223, 192, 131, 0.25);
+      border-radius: 16px;
+      pointer-events: none;
     }
-    .hero-image { display: block; width: 100%; height: auto; }
-    .hero-content { min-width: 0; padding: 48px 0 48px clamp(32px, 5vw, 72px); }
-    .event-label {
-      margin: 0 0 20px;
-      color: #f6dfb5;
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: .08em;
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      min-width: 0;
     }
-    h1, h2, p { margin-top: 0; }
+
+    .school-name {
+      margin: 0 0 14px;
+      color: #d6e4de;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+    }
+
     h1 {
-      margin-bottom: 0;
+      margin: 0;
       font-family: var(--serif);
-      font-size: clamp(48px, 7vw, 88px);
+      font-size: clamp(28px, 4.2vw, 46px);
       font-weight: 700;
-      line-height: 1.16;
-      letter-spacing: .01em;
-      text-wrap: balance;
+      line-height: 1.32;
+      letter-spacing: 0.04em;
+      color: #ffffff;
     }
-    .hero-subtitle {
-      margin: 16px 0 24px;
-      font-size: clamp(18px, 2.4vw, 24px);
-      font-weight: 750;
-    }
+
     .event-date {
       display: block;
-      margin: 0 0 20px;
-      color: #fae5bc;
-      font-size: 16px;
-      font-weight: 650;
+      margin: 18px 0 16px;
+      color: var(--gold-soft);
+      font-weight: 700;
     }
+
     .hero-link {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 24px;
+      gap: 18px;
       min-height: 48px;
-      padding: 10px 22px;
+      padding: 10px 20px;
       border-radius: 8px;
       background: var(--gold);
-      color: #19352c;
+      color: var(--spruce);
+      font-weight: 700;
       text-decoration: none;
-      font-weight: 800;
     }
-    .hero-link:hover { background: #ffe3ad; }
-    .hero-link:focus-visible { outline: 3px solid #fffdf7; outline-offset: 4px; }
+
+    .hero-link:hover { background: var(--gold-soft); }
+    .hero-link:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+
+    .hero-art {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-art::after {
+      content: "";
+      position: absolute;
+      width: 82%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(247, 235, 210, 0.22) 0%, rgba(247, 235, 210, 0) 70%);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .hero-image {
+      display: block;
+      width: 100%;
+      max-width: 380px;
+      height: auto;
+      filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.25));
+    }
+
+    /* メインコンテンツ */
     .page {
       display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
       align-items: start;
       gap: 24px;
-      width: min(calc(100% - 48px), 1184px);
+      width: min(calc(100% - 32px), 1120px);
       margin: 0 auto;
     }
+
     .card {
       min-width: 0;
-      padding: clamp(24px, 3.4vw, 38px);
+      padding: clamp(24px, 3.5vw, 38px);
       border: 1px solid var(--line);
-      border-radius: 18px;
+      border-radius: 20px;
       background: var(--card);
-      box-shadow: 0 6px 20px #5c503a08;
-      scroll-margin-top: 18px;
+      box-shadow: 0 8px 24px rgba(30, 45, 39, 0.04);
+      scroll-margin-top: 20px;
     }
-    .card h2 {
+
+    .card-header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin: 0 0 18px;
+      margin: 0 0 20px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #f0ece3;
+    }
+
+    .card h2 {
+      margin: 0;
       color: var(--spruce);
-      font-size: clamp(21px, 2.3vw, 27px);
-      line-height: 1.4;
+      font-size: clamp(20px, 2.2vw, 24px);
+      font-weight: 700;
+      line-height: 1.35;
     }
-    .overview h2 { font-family: var(--serif); }
-    .info {
-      display: grid;
-      grid-template-columns: 6em minmax(0, 1fr);
-      gap: 12px;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--line);
+
+    .overview .card h2,
+    .overview h2 {
+      font-family: var(--serif);
+      letter-spacing: 0.04em;
     }
-    .info strong { color: var(--spruce); }
-    .warn {
-      margin: 20px 0 0;
-      padding: 12px 14px;
-      border: 1px solid #ead6ad;
-      border-radius: 8px;
-      background: #fcf2df;
-      color: #583f2a;
-      font-size: 14px;
-    }
+
     .step {
       display: inline-grid;
-      flex: 0 0 34px;
-      height: 34px;
       place-items: center;
+      flex: 0 0 32px;
+      height: 32px;
       border-radius: 50%;
-      background: #f2e0dd;
-      color: #743139;
-      font-size: 16px;
+      background: var(--spruce);
+      color: var(--gold);
+      font-size: 15px;
       font-weight: 800;
     }
-    label { display: block; margin-top: 16px; font-weight: 650; }
-    .req { margin-left: 5px; color: var(--berry); font-size: 12px; }
-    input:not([type="radio"], [type="checkbox"], [type="hidden"]), select {
-      width: 100%;
-      min-height: 49px;
-      padding: 10px 12px;
-      border: 1px solid #abb8ad;
+
+    /* 開催概要リスト */
+    .info-list {
+      margin: 0;
+    }
+
+    .info {
+      display: grid;
+      grid-template-columns: 6.5em minmax(0, 1fr);
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 15.5px;
+    }
+
+    .info:last-of-type {
+      border-bottom: none;
+    }
+
+    .info strong {
+      color: var(--spruce);
+      font-weight: 700;
+    }
+
+    .info span {
+      color: var(--ink);
+    }
+
+    .warn {
+      margin: 20px 0 0;
+      padding: 14px 16px;
+      border-left: 4px solid var(--berry);
       border-radius: 8px;
-      background: #fff;
+      background: #fdf6f6;
+      color: #4a2328;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    /* フォーム要素 */
+    .form-intro {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    label.field-label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 18px;
+      margin-bottom: 6px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--spruce);
+    }
+
+    .req {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 4px;
+      background: #fae8ea;
+      color: var(--berry);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    input:not([type="radio"], [type="checkbox"], [type="hidden"]),
+    select {
+      width: 100%;
+      min-height: 48px;
+      padding: 10px 14px;
+      border: 1.5px solid #cbd3cf;
+      border-radius: 10px;
+      background: #fbfcfa;
       color: var(--ink);
       font: inherit;
+      transition: border-color 0.15s, background 0.15s, box-shadow 0.15s;
     }
-    input:focus-visible, select:focus-visible, button:focus-visible {
-      outline: 3px solid #54735f;
-      outline-offset: 2px;
+
+    input:not([type="radio"], [type="checkbox"], [type="hidden"]):focus,
+    select:focus {
+      outline: none;
+      border-color: var(--spruce);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(17, 54, 44, 0.12);
     }
-    input[type="checkbox"], input[type="radio"] { accent-color: var(--berry); }
-    .option-row { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px; }
-    .option-row label { margin: 0; font-weight: 400; }
-    .check { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
-    .check input { flex: 0 0 18px; height: 18px; margin: 5px 0 0; }
-    button {
-      width: 100%;
-      min-height: 49px;
+
+    input[type="checkbox"],
+    input[type="radio"] {
+      accent-color: var(--berry);
+    }
+
+    .option-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .radio-card {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 14px;
+      border: 1.5px solid #cbd3cf;
+      border-radius: 10px;
+      background: #fbfcfa;
+      font-size: 15px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .radio-card:has(input:checked) {
+      border-color: var(--spruce);
+      background: #f0f6f4;
+      font-weight: 700;
+    }
+
+    .check-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
       margin-top: 20px;
-      padding: 12px 16px;
+      padding: 13px 14px;
+      border: 1.5px solid #dce2df;
+      border-radius: 10px;
+      background: #f9faf9;
+      font-size: 14px;
+      line-height: 1.6;
+      cursor: pointer;
+    }
+
+    .check-box:has(input:checked) {
+      border-color: var(--spruce);
+      background: #f0f6f4;
+    }
+
+    .check-box input {
+      flex: 0 0 18px;
+      height: 18px;
+      margin-top: 3px;
+      cursor: pointer;
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      min-height: 52px;
+      margin-top: 20px;
+      padding: 12px 20px;
       border: 0;
-      border-radius: 8px;
-      background: var(--berry);
-      color: #fff;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--berry) 0%, #752230 100%);
+      color: #ffffff;
       cursor: pointer;
       font: inherit;
-      font-weight: 750;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      box-shadow: 0 6px 16px rgba(143, 45, 60, 0.25);
+      transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
     }
-    button:hover { background: #742532; }
-    button:disabled { opacity: .65; cursor: wait; }
-    .note { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
-    .hp { position: absolute; left: -9999px; top: -9999px; }
-    [hidden] { display: none !important; }
+
+    button[type="submit"]:hover {
+      background: linear-gradient(135deg, #9e3343 0%, #802635 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(143, 45, 60, 0.32);
+    }
+
+    button[type="submit"]:active {
+      transform: translateY(0);
+    }
+
+    button[type="submit"]:disabled {
+      opacity: 0.65;
+      cursor: wait;
+      transform: none;
+    }
+
+    .note {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .hp {
+      position: absolute;
+      left: -9999px;
+      top: -9999px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
     footer {
-      padding: 34px 16px 42px;
+      padding: 40px 16px 48px;
       color: var(--muted);
       text-align: center;
       font-size: 13px;
+      line-height: 1.8;
     }
-    @media (max-width: 800px) {
-      .page { grid-template-columns: 1fr; width: min(calc(100% - 32px), 600px); gap: 16px; }
+
+    footer strong {
+      color: var(--spruce);
+      font-size: 14px;
+    }
+
+    /* レスポンシブ対応 */
+    @media (max-width: 840px) {
+      .hero-wrap {
+        width: calc(100% - 24px);
+        margin: 14px auto 18px;
+      }
+
       .hero {
-        grid-template-columns: minmax(0, 1fr);
-        width: min(calc(100% - 32px), 600px);
-        min-height: 0;
-        margin: 16px auto;
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 28px 20px 32px;
+        gap: 16px;
         border-radius: 18px;
       }
+
+      .hero::before {
+        inset: 7px;
+        border-radius: 12px;
+      }
+
       .hero-art {
         order: -1;
-        padding: 17px 18px 10px;
       }
-      .hero-image { max-width: 410px; }
-      .hero-art::before { width: min(70%, 350px); }
-      .hero-content { padding: 8px 24px 28px; }
-      .event-label { margin-bottom: 12px; font-size: 12px; }
-      h1 { font-size: clamp(43px, 11vw, 64px); }
-      .hero-subtitle { margin: 10px 0 13px; }
-      .event-date { margin-bottom: 14px; font-size: 15px; }
+
+      .hero-image {
+        max-width: 260px;
+      }
+
+      .page {
+        grid-template-columns: 1fr;
+        width: calc(100% - 24px);
+        gap: 18px;
+      }
+
+      .card {
+        padding: 22px 18px;
+        border-radius: 16px;
+      }
     }
-    @media (max-width: 390px) {
-      .card { padding: 22px 17px; }
-      .info { grid-template-columns: 5em minmax(0, 1fr); gap: 8px; }
+
+    @media (max-width: 400px) {
+      .info {
+        grid-template-columns: 5.5em minmax(0, 1fr);
+        gap: 8px;
+        font-size: 14.5px;
+      }
+
+      .option-row {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="hero-content">
-      <p class="event-label">第63回 熊工定期演奏会 特別企画</p>
-      <h1>サンタの旅</h1>
-      <p class="hero-subtitle">小・中・高校生 ゲネプロ無料見学</p>
-      <time class="event-date" datetime="2027-01-16">2027年1月16日（土）</time>
-      <a class="hero-link" id="applicationLink" href="#emailStage">事前申込みへ <span aria-hidden="true">↓</span></a>
-    </div>
-    <div class="hero-art">
-      <img class="hero-image" src="./santa-journey.webp" alt="" width="1200" height="800" fetchpriority="high">
-    </div>
-  </header>
+  <div class="hero-wrap">
+    <header class="hero">
+      <div class="hero-content">
+        <p class="school-name">熊本県立熊本工業高等学校 吹奏楽部｜第63回 熊工定期演奏会</p>
+        <h1>小・中・高校生限定<br>ゲネプロ無料見学会</h1>
+        <time class="event-date" datetime="2027-01-16">2027年1月16日（土）</time>
+        <a class="hero-link" id="applicationLink" href="#emailStage">事前申込みへ <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art">
+        <img class="hero-image" src="./santa-journey.webp" alt="" width="1200" height="800" fetchpriority="high">
+      </div>
+    </header>
+  </div>
+
   <main class="page">
     <section class="card overview" aria-labelledby="overview-title">
-      <h2 id="overview-title">開催概要</h2>
-      <div class="info"><strong>開催日</strong><span>2027年1月16日（土）</span></div>
-      <div class="info"><strong>受付開始</strong><span>10:00／正面受付口</span></div>
-      <div class="info"><strong>集合・入場</strong><span>受付後、10:20までにホワイエ（ロビー）へお集まりください。全体説明の後、係員が大ホールへご案内します。</span></div>
-      <div class="info"><strong>見学時間</strong><span>10:30〜12:00</span></div>
-      <div class="info"><strong>解散</strong><span>見学終了後、アンケートを提出して順次解散</span></div>
-      <div class="info"><strong>会場</strong><span>市民会館シアーズホーム夢ホール 大ホール</span></div>
-      <div class="info"><strong>対象・料金</strong><span>小学生・中学生・高校生／無料・事前申込制。児童・生徒1名につき保護者1名まで帯同できます。</span></div>
+      <div class="card-header">
+        <h2 id="overview-title">開催概要</h2>
+      </div>
+      <div class="info-list">
+        <div class="info"><strong>開催日</strong><span>2027年1月16日（土）</span></div>
+        <div class="info"><strong>受付開始</strong><span>10:00／正面受付口</span></div>
+        <div class="info"><strong>集合・入場</strong><span>受付後、10:20までにホワイエ（ロビー）へお集まりください。全体説明の後、係員が大ホールへご案内します。</span></div>
+        <div class="info"><strong>見学時間</strong><span>10:30〜12:00</span></div>
+        <div class="info"><strong>解散</strong><span>見学終了後、アンケートを提出して順次解散</span></div>
+        <div class="info"><strong>会場</strong><span>市民会館シアーズホーム夢ホール 大ホール</span></div>
+        <div class="info"><strong>対象・料金</strong><span>小学生・中学生・高校生／無料・事前申込制。児童・生徒1名につき保護者1名まで帯同できます。</span></div>
+      </div>
       <p class="warn">見学中は原則として途中退館・再入場できません。トイレ・体調不良・緊急時には係員にお申し出ください。撮影・録音はお控えください。</p>
     </section>
 
     <section class="card" id="emailStage" tabindex="-1">
-      <h2><span class="step">1</span>メールアドレスの確認</h2>
-      <p>高校生を含め、お申し込みは保護者の方が行ってください。メールアドレスに専用リンクを送ります。リンクから申込フォームへ進んでください。</p>
+      <div class="card-header">
+        <span class="step">1</span>
+        <h2>メールアドレスの確認</h2>
+      </div>
+      <p class="form-intro">高校生を含め、お申し込みは保護者の方が行ってください。ご入力いただいたメールアドレスに申込専用リンクをお送りします。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="emailForm">
         <input type="hidden" name="action" value="sendLink">
         <div class="hp"><label>この項目は入力しないでください<input name="website" tabindex="-1" autocomplete="off"></label></div>
-        <label for="email">QRコード受信用メールアドレス <span class="req">必須</span></label>
+
+        <label class="field-label" for="email">QRコード受信用メールアドレス <span class="req">必須</span></label>
         <input type="email" name="email" id="email" maxlength="254" placeholder="example@example.com" autocomplete="email" required>
-        <label class="check"><input type="checkbox" name="agree" value="yes" required>申込受付・当日の安全管理・緊急連絡・QRコード送信のため、入力情報を学校が利用することに同意します。</label>
+
+        <label class="check-box">
+          <input type="checkbox" name="agree" value="yes" required>
+          <span>申込受付・当日の安全管理・緊急連絡・QRコード送信のため、入力情報を学校が利用することに同意します。</span>
+        </label>
+
         <button type="submit">確認メールを送信する</button>
-        <p class="note">届かない場合は迷惑メールをご確認ください。メールの専用リンクは24時間有効です。</p>
+        <p class="note">※メールが届かない場合は迷惑メールフォルダをご確認ください。メール内の専用リンクは24時間有効です。</p>
       </form>
     </section>
 
     <section class="card" id="formStage" tabindex="-1" hidden>
-      <h2><span class="step">2</span>見学申込み</h2>
-      <p>保護者の方が下記をご入力ください。<br>兄弟姉妹が参加する場合は、１名ずつお申し込みください。</p>
+      <div class="card-header">
+        <span class="step">2</span>
+        <h2>見学申込み</h2>
+      </div>
+      <p class="form-intro">保護者の方が下記をご入力ください。<br>兄弟姉妹が参加する場合は、1名ずつお申し込みください。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="entryForm">
         <input type="hidden" name="action" value="register">
         <input type="hidden" name="authToken" id="authToken">
         <div class="hp"><label>この項目は入力しないでください<input name="website" tabindex="-1" autocomplete="off"></label></div>
-        <label for="childName">児童・生徒氏名 <span class="req">必須</span></label>
-        <input name="childName" id="childName" autocomplete="off" maxlength="60" required>
-        <label for="grade">区分 <span class="req">必須</span></label>
+
+        <label class="field-label" for="childName">児童・生徒氏名 <span class="req">必須</span></label>
+        <input name="childName" id="childName" autocomplete="off" maxlength="60" placeholder="例：熊工 太郎" required>
+
+        <label class="field-label" for="grade">区分 <span class="req">必須</span></label>
         <select name="grade" id="grade" required>
           <option value="">選択してください</option>
           <option>小学1年</option><option>小学2年</option><option>小学3年</option><option>小学4年</option><option>小学5年</option><option>小学6年</option>
           <option>中学1年</option><option>中学2年</option><option>中学3年</option>
           <option>高校1年</option><option>高校2年</option><option>高校3年</option>
         </select>
-        <label for="school">学校名 <span class="req">必須</span></label>
+
+        <label class="field-label" for="school">学校名 <span class="req">必須</span></label>
         <input name="school" id="school" maxlength="100" placeholder="例：〇〇高等学校" required>
-        <label for="guardianName">保護者氏名 <span class="req">必須</span></label>
-        <input name="guardianName" id="guardianName" maxlength="60" autocomplete="name" required>
-        <label for="phone">保護者の携帯電話番号 <span class="req">必須</span></label>
+
+        <label class="field-label" for="guardianName">保護者氏名 <span class="req">必須</span></label>
+        <input name="guardianName" id="guardianName" maxlength="60" autocomplete="name" placeholder="例：熊工 花子" required>
+
+        <label class="field-label" for="phone">保護者の携帯電話番号 <span class="req">必須</span></label>
         <input name="phone" id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09012345678" pattern="0[789]0[0-9]{8}" title="ハイフンなしで11桁の携帯電話番号をご入力ください" required>
-        <label>保護者の帯同予定 <span class="req">必須</span></label>
-        <div class="option-row"><label><input type="radio" name="accompanied" value="あり" required> あり（１名）</label><label><input type="radio" name="accompanied" value="なし"> なし</label></div>
-        <label class="check"><input type="checkbox" name="agree" value="yes" required>保護者として申込みます。見学中のルールおよび個人情報の利用目的を確認しました。</label>
+
+        <label class="field-label">保護者の帯同予定 <span class="req">必須</span></label>
+        <div class="option-row">
+          <label class="radio-card"><input type="radio" name="accompanied" value="あり" required> <span>あり（1名）</span></label>
+          <label class="radio-card"><input type="radio" name="accompanied" value="なし"> <span>なし</span></label>
+        </div>
+
+        <label class="check-box">
+          <input type="checkbox" name="agree" value="yes" required>
+          <span>保護者として申込みます。見学中のルールおよび個人情報の利用目的を確認しました。</span>
+        </label>
+
         <button type="submit">この内容で申し込む</button>
-        <p class="note">送信後、受付QRコードを認証済みメールアドレスへ送ります。スマートフォンで提示するか、メール・添付画像を印刷してご持参ください。</p>
+        <p class="note">※送信後、受付QRコードを認証済みメールアドレスへお送りします。当日はスマートフォンで提示するか、メール・添付画像を印刷してご持参ください。</p>
       </form>
     </section>
   </main>
-  <footer>熊本県立熊本工業高等学校 吹奏楽部<br>※リハーサルの進行状況により、見学内容を変更する場合があります。</footer>
+
+  <footer>
+    <strong>熊本県立熊本工業高等学校 吹奏楽部</strong><br>
+    ※リハーサルの進行状況により、見学内容を変更する場合があります。
+  </footer>
+
   <script>
     (() => {
       // 認証トークンはURLフラグメント（#auth=...）でのみ受け取る。
@@ -312,10 +577,10 @@
         document.getElementById('emailStage').hidden = true;
         document.getElementById('formStage').hidden = false;
         document.getElementById('applicationLink').href = '#formStage';
-        document.getElementById('formStage').scrollIntoView({block:'start'});
+        document.getElementById('formStage').scrollIntoView({ block: 'start' });
         history.replaceState(null, '', location.pathname + location.search);
       }
-      for (const id of ['emailForm','entryForm']) {
+      for (const id of ['emailForm', 'entryForm']) {
         document.getElementById(id).addEventListener('submit', function () {
           const btn = this.querySelector('button[type=submit]');
           btn.disabled = true;
