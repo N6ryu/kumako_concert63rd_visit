@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <title>小・中・高校生限定 公開リハーサル 申し込みフォーム｜第63回 熊工定期演奏会</title>
+  <title>小・中・高校生限定 公開リハーサル 申し込みフォーム｜第63回 熊工定演</title>
   <style>
     :root {
       color-scheme: light;
@@ -228,6 +228,9 @@
       font-size: 15px;
     }
 
+    .applicant-rules { padding-inline-start: 1.4em; }
+    .applicant-rules li + li { margin-top: 4px; }
+
     label.field-label {
       display: flex;
       align-items: center;
@@ -447,7 +450,7 @@
   <div class="hero-wrap">
     <header class="hero">
       <div class="hero-content">
-        <p class="school-name">熊本県立熊本工業高等学校 吹奏楽部｜第63回 熊工定期演奏会</p>
+        <p class="school-name">熊本県立熊本工業高等学校 吹奏楽部｜第63回 熊工定演</p>
         <h1>小・中・高校生限定<br>公開リハーサル</h1>
         <p class="hero-subtitle">申し込みフォーム</p>
       </div>
@@ -483,7 +486,11 @@
         <span class="step">1</span>
         <h2>メールアドレスの確認</h2>
       </div>
-      <p class="form-intro">高校生を含め、お申し込みは保護者の方が行ってください。ご入力いただいたメールアドレスに申込専用リンクをお送りします。</p>
+      <ul class="form-intro applicant-rules">
+        <li>小・中学生は、保護者がお申し込みください。</li>
+        <li>高校生は、ご本人または保護者がお申し込みいただけます。</li>
+      </ul>
+      <p class="form-intro">お申し込みになる方のメールアドレスに、申込専用リンクをお送りします。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="emailForm">
         <input type="hidden" name="action" value="sendLink">
         <div class="hp"><label>この項目は入力しないでください<input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -506,7 +513,8 @@
         <span class="step">2</span>
         <h2>見学申込み</h2>
       </div>
-      <p class="form-intro">保護者の方が下記をご入力ください。<br>兄弟姉妹が参加する場合は、1名ずつお申し込みください。</p>
+      <p class="form-intro">参加される児童・生徒の情報をご入力ください。兄弟姉妹が参加する場合は、1名ずつお申し込みください。</p>
+      <p class="form-intro">高校生ご本人が申し込む場合も、緊急時の連絡先として保護者の氏名と携帯電話番号をご入力ください。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="entryForm">
         <input type="hidden" name="action" value="register">
         <input type="hidden" name="authToken" id="authToken">
@@ -540,7 +548,7 @@
 
         <label class="check-box">
           <input type="checkbox" name="agree" value="yes" required>
-          <span>保護者として申込みます。見学中のルールおよび個人情報の利用目的を確認しました。</span>
+          <span>申し込み条件（小・中学生は保護者、高校生は本人または保護者）、見学中のルール、個人情報の利用目的を確認しました。</span>
         </label>
 
         <button type="submit">この内容で申し込む</button>
