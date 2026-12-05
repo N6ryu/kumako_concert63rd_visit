@@ -26,23 +26,23 @@
   </style>
 </head>
 <body>
-  <header class="top"><div class="eyebrow">第63回 熊工定期演奏会 特別企画</div><h1>小・中学生 ゲネプロ無料見学</h1><p>本番直前の演奏や舞台づくりを見学しませんか？</p></header>
+  <header class="top"><div class="eyebrow">第63回 熊工定期演奏会 特別企画</div><h1>小・中・高校生 ゲネプロ無料見学</h1><p>本番直前の演奏や舞台づくりを見学しませんか？</p></header>
   <main>
     <section class="card" aria-label="開催概要">
       <h2>開催概要</h2>
       <div class="info"><strong>開催日</strong><span>2027年1月16日（土）</span></div>
-      <div class="info"><strong>受付</strong><span>9:45〜10:00／正面受付口</span></div>
-      <div class="info"><strong>説明・移動</strong><span>10:00〜</span></div>
-      <div class="info"><strong>見学終了</strong><span>11:30</span></div>
-      <div class="info"><strong>解散</strong><span>アンケート提出後、11:45までに順次解散</span></div>
+      <div class="info"><strong>受付開始</strong><span>10:00／正面受付口</span></div>
+      <div class="info"><strong>集合・入場</strong><span>受付後、10:20までにホワイエ（ロビー）へお集まりください。全体説明の後、係員が大ホールへご案内します。</span></div>
+      <div class="info"><strong>見学時間</strong><span>10:30〜12:00</span></div>
+      <div class="info"><strong>解散</strong><span>見学終了後、アンケートを提出して順次解散</span></div>
       <div class="info"><strong>会場</strong><span>市民会館シアーズホーム夢ホール 大ホール</span></div>
-      <div class="info"><strong>対象・料金</strong><span>小学生・中学生／無料。児童・生徒１名につき保護者１名まで帯同可能</span></div>
+      <div class="info"><strong>対象・料金</strong><span>小学生・中学生・高校生／無料・事前申込制。児童・生徒1名につき保護者1名まで帯同できます。</span></div>
       <p class="warn">見学中は原則として途中退館・再入場できません。トイレ・体調不良・緊急時には係員にお申し出ください。撮影・録音はお控えください。</p>
     </section>
 
     <section class="card" id="emailStage">
       <h2><span class="step">1</span>メールアドレスの確認</h2>
-      <p>申し込みは保護者の方が行ってください。メールアドレスに専用リンクを送ります。リンクから申込フォームへ進んでください。</p>
+      <p>高校生を含め、お申し込みは保護者の方が行ってください。メールアドレスに専用リンクを送ります。リンクから申込フォームへ進んでください。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="emailForm">
         <input type="hidden" name="action" value="sendLink">
         <div class="hp"><label>この項目は入力しないでください<input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -56,7 +56,7 @@
 
     <section class="card" id="formStage" hidden>
       <h2><span class="step">2</span>見学申込み</h2>
-      <p>メールのリンクを確認できました。保護者の方が下記をご入力ください。<br>兄弟姉妹が参加する場合は、１名ずつお申し込みください。</p>
+      <p>保護者の方が下記をご入力ください。<br>兄弟姉妹が参加する場合は、１名ずつお申し込みください。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="entryForm">
         <input type="hidden" name="action" value="register">
         <input type="hidden" name="authToken" id="authToken">
@@ -68,9 +68,10 @@
           <option value="">選択してください</option>
           <option>小学1年</option><option>小学2年</option><option>小学3年</option><option>小学4年</option><option>小学5年</option><option>小学6年</option>
           <option>中学1年</option><option>中学2年</option><option>中学3年</option>
+          <option>高校1年</option><option>高校2年</option><option>高校3年</option>
         </select>
         <label for="school">学校名 <span class="req">必須</span></label>
-        <input name="school" id="school" maxlength="100" placeholder="例：熊本市立〇〇小学校" required>
+        <input name="school" id="school" maxlength="100" placeholder="例：〇〇高等学校" required>
         <label for="guardianName">保護者氏名 <span class="req">必須</span></label>
         <input name="guardianName" id="guardianName" maxlength="60" autocomplete="name" required>
         <label for="phone">保護者の携帯電話番号 <span class="req">必須</span></label>
