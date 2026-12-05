@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <title>小・中・高校生限定 ゲネプロ無料見学会｜第63回 熊工定期演奏会</title>
+  <title>小・中・高校生限定 公開リハーサル 申し込みフォーム｜第63回 熊工定期演奏会</title>
   <style>
     :root {
       color-scheme: light;
@@ -93,28 +93,11 @@
       color: #ffffff;
     }
 
-    .event-date {
-      display: block;
-      margin: 18px 0 16px;
+    .hero-subtitle {
+      margin: 18px 0 0;
       color: var(--gold-soft);
       font-weight: 700;
     }
-
-    .hero-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 18px;
-      min-height: 48px;
-      padding: 10px 20px;
-      border-radius: 8px;
-      background: var(--gold);
-      color: var(--spruce);
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .hero-link:hover { background: var(--gold-soft); }
-    .hero-link:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 
     .hero-art {
       position: relative;
@@ -227,7 +210,7 @@
 
     .warn {
       margin: 20px 0 0;
-      padding: 14px 16px;
+      padding: 14px 16px 14px 34px;
       border-left: 4px solid var(--berry);
       border-radius: 8px;
       background: #fdf6f6;
@@ -235,6 +218,8 @@
       font-size: 14px;
       line-height: 1.7;
     }
+
+    .warn li + li { margin-top: 5px; }
 
     /* フォーム要素 */
     .form-intro {
@@ -463,9 +448,8 @@
     <header class="hero">
       <div class="hero-content">
         <p class="school-name">熊本県立熊本工業高等学校 吹奏楽部｜第63回 熊工定期演奏会</p>
-        <h1>小・中・高校生限定<br>ゲネプロ無料見学会</h1>
-        <time class="event-date" datetime="2027-01-16">2027年1月16日（土）</time>
-        <a class="hero-link" id="applicationLink" href="#emailStage">事前申込みへ <span aria-hidden="true">↓</span></a>
+        <h1>小・中・高校生限定<br>公開リハーサル</h1>
+        <p class="hero-subtitle">申し込みフォーム</p>
       </div>
       <div class="hero-art">
         <img class="hero-image" src="./santa-journey.webp" alt="" width="1200" height="800" fetchpriority="high">
@@ -487,7 +471,11 @@
         <div class="info"><strong>会場</strong><span>市民会館シアーズホーム夢ホール 大ホール</span></div>
         <div class="info"><strong>対象・料金</strong><span>小学生・中学生・高校生／無料・事前申込制。児童・生徒1名につき保護者1名まで帯同できます。</span></div>
       </div>
-      <p class="warn">見学中は原則として途中退館・再入場できません。トイレ・体調不良・緊急時には係員にお申し出ください。撮影・録音はお控えください。</p>
+      <ul class="warn" aria-label="見学中の注意事項">
+        <li>見学中は原則として途中退館・再入場できません。</li>
+        <li>トイレ・体調不良・緊急時には案内する顧問にお申し出ください。</li>
+        <li>撮影・録音はお控えください。</li>
+      </ul>
     </section>
 
     <section class="card" id="emailStage" tabindex="-1">
@@ -576,7 +564,6 @@
         document.getElementById('authToken').value = token;
         document.getElementById('emailStage').hidden = true;
         document.getElementById('formStage').hidden = false;
-        document.getElementById('applicationLink').href = '#formStage';
         document.getElementById('formStage').scrollIntoView({ block: 'start' });
         history.replaceState(null, '', location.pathname + location.search);
       }
