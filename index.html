@@ -5,31 +5,247 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
-  <title>第63回熊工定演｜ゲネプロ無料見学</title>
+  <title>サンタの旅｜第63回熊工定演 ゲネプロ無料見学</title>
   <style>
-    :root { --ink:#17314c; --blue:#173f6b; --gold:#b8904d; --bg:#f3f5f8; }
-    * {box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,system-ui,sans-serif;line-height:1.7}
-    .top{background:linear-gradient(135deg,#102b48,#285277);color:white;padding:38px 16px 42px;text-align:center}
-    .top .eyebrow{letter-spacing:.17em;color:#f5dcab;font-size:13px}.top h1{font-size:clamp(27px,5vw,38px);line-height:1.35;margin:8px auto;max-width:650px}.top p{font-size:16px;margin:10px auto 0;opacity:.95}
-    main{max-width:770px;margin:-22px auto 50px;padding:0 16px}.card{background:white;border-radius:17px;padding:26px;box-shadow:0 6px 26px #152f4812;margin-bottom:18px}
-    .info{display:grid;grid-template-columns:110px 1fr;gap:12px;border-bottom:1px solid #edf0f2;padding:8px 0}.info:last-child{border:none}
-    .info strong{color:var(--blue)}h2{font-size:21px;margin:0 0 15px}h3{font-size:17px;margin:5px 0 10px}
-    .step{display:inline-grid;place-items:center;width:33px;height:33px;background:var(--blue);color:white;border-radius:50%;font-weight:bold;margin-right:9px}
-    label{display:block;font-weight:650;margin-top:16px}.req{color:#b02734;font-size:12px;margin-left:5px}
-    input,select{width:100%;border:1px solid #b9c7d4;border-radius:9px;padding:13px 12px;font:inherit;background:white;min-height:49px}
-    input:focus,select:focus{outline:3px solid #b8cce0;border-color:var(--blue)}.option-row{display:flex;gap:20px;flex-wrap:wrap;padding:8px 0}.option-row label{margin:0;font-weight:400}.option-row input{width:auto;min-height:unset}
-    .check{display:flex;align-items:flex-start;gap:10px;font-weight:400}.check input{width:20px;min-height:unset;margin-top:7px;flex:none}
-    button{width:100%;padding:15px 12px;background:var(--blue);color:white;border:0;border-radius:9px;font:inherit;font-weight:700;cursor:pointer;margin-top:20px}
-    button:hover{background:#0d2a47}button:disabled{opacity:.55;cursor:wait}.note{font-size:13px;color:#516479}.warn{background:#fff9ed;border-left:4px solid var(--gold);padding:12px 14px;border-radius:3px;font-size:14px}
-    .hp{position:absolute;left:-9999px;top:-9999px}footer{text-align:center;padding:10px 15px 30px;font-size:13px;color:#586c7c}
-    [hidden]{display:none!important}@media(max-width:520px){.card{padding:21px 17px}.info{grid-template-columns:95px 1fr}.top{padding:30px 12px 45px}}
+    :root {
+      color-scheme: light;
+      --paper: #f8f3e9;
+      --card: #fffdf7;
+      --ink: #28372f;
+      --spruce: #12382f;
+      --berry: #8f303e;
+      --gold: #f4d08b;
+      --line: #e8ded0;
+      --muted: #4f6056;
+      --serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.75 "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, system-ui, sans-serif;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+      align-items: center;
+      width: min(calc(100% - 48px), 1184px);
+      min-height: 456px;
+      margin: 28px auto 24px;
+      overflow: hidden;
+      background: #10392f;
+      color: #fff8e7;
+      border-radius: 24px;
+      box-shadow: 0 12px 38px #17352b19;
+    }
+    .hero-art {
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      align-self: stretch;
+      place-items: center;
+      min-width: 0;
+      padding: 36px clamp(24px, 4vw, 48px) 36px 4px;
+    }
+    .hero-art::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 78%;
+      aspect-ratio: 1.46;
+      border-radius: 50%;
+      background: #f2e3c6;
+    }
+    .hero-image { display: block; width: 100%; height: auto; }
+    .hero-content { min-width: 0; padding: 48px 0 48px clamp(32px, 5vw, 72px); }
+    .event-label {
+      margin: 0 0 20px;
+      color: #f6dfb5;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+    h1, h2, p { margin-top: 0; }
+    h1 {
+      margin-bottom: 0;
+      font-family: var(--serif);
+      font-size: clamp(48px, 7vw, 88px);
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: .01em;
+      text-wrap: balance;
+    }
+    .hero-subtitle {
+      margin: 16px 0 24px;
+      font-size: clamp(18px, 2.4vw, 24px);
+      font-weight: 750;
+    }
+    .event-date {
+      display: block;
+      margin: 0 0 20px;
+      color: #fae5bc;
+      font-size: 16px;
+      font-weight: 650;
+    }
+    .hero-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      min-height: 48px;
+      padding: 10px 22px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: #19352c;
+      text-decoration: none;
+      font-weight: 800;
+    }
+    .hero-link:hover { background: #ffe3ad; }
+    .hero-link:focus-visible { outline: 3px solid #fffdf7; outline-offset: 4px; }
+    .page {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      align-items: start;
+      gap: 24px;
+      width: min(calc(100% - 48px), 1184px);
+      margin: 0 auto;
+    }
+    .card {
+      min-width: 0;
+      padding: clamp(24px, 3.4vw, 38px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--card);
+      box-shadow: 0 6px 20px #5c503a08;
+      scroll-margin-top: 18px;
+    }
+    .card h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 18px;
+      color: var(--spruce);
+      font-size: clamp(21px, 2.3vw, 27px);
+      line-height: 1.4;
+    }
+    .overview h2 { font-family: var(--serif); }
+    .info {
+      display: grid;
+      grid-template-columns: 6em minmax(0, 1fr);
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .info strong { color: var(--spruce); }
+    .warn {
+      margin: 20px 0 0;
+      padding: 12px 14px;
+      border: 1px solid #ead6ad;
+      border-radius: 8px;
+      background: #fcf2df;
+      color: #583f2a;
+      font-size: 14px;
+    }
+    .step {
+      display: inline-grid;
+      flex: 0 0 34px;
+      height: 34px;
+      place-items: center;
+      border-radius: 50%;
+      background: #f2e0dd;
+      color: #743139;
+      font-size: 16px;
+      font-weight: 800;
+    }
+    label { display: block; margin-top: 16px; font-weight: 650; }
+    .req { margin-left: 5px; color: var(--berry); font-size: 12px; }
+    input:not([type="radio"], [type="checkbox"], [type="hidden"]), select {
+      width: 100%;
+      min-height: 49px;
+      padding: 10px 12px;
+      border: 1px solid #abb8ad;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+    }
+    input:focus-visible, select:focus-visible, button:focus-visible {
+      outline: 3px solid #54735f;
+      outline-offset: 2px;
+    }
+    input[type="checkbox"], input[type="radio"] { accent-color: var(--berry); }
+    .option-row { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px; }
+    .option-row label { margin: 0; font-weight: 400; }
+    .check { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
+    .check input { flex: 0 0 18px; height: 18px; margin: 5px 0 0; }
+    button {
+      width: 100%;
+      min-height: 49px;
+      margin-top: 20px;
+      padding: 12px 16px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--berry);
+      color: #fff;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 750;
+    }
+    button:hover { background: #742532; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .note { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+    .hp { position: absolute; left: -9999px; top: -9999px; }
+    [hidden] { display: none !important; }
+    footer {
+      padding: 34px 16px 42px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+    @media (max-width: 800px) {
+      .page { grid-template-columns: 1fr; width: min(calc(100% - 32px), 600px); gap: 16px; }
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        width: min(calc(100% - 32px), 600px);
+        min-height: 0;
+        margin: 16px auto;
+        border-radius: 18px;
+      }
+      .hero-art {
+        order: -1;
+        padding: 17px 18px 10px;
+      }
+      .hero-image { max-width: 410px; }
+      .hero-art::before { width: min(70%, 350px); }
+      .hero-content { padding: 8px 24px 28px; }
+      .event-label { margin-bottom: 12px; font-size: 12px; }
+      h1 { font-size: clamp(43px, 11vw, 64px); }
+      .hero-subtitle { margin: 10px 0 13px; }
+      .event-date { margin-bottom: 14px; font-size: 15px; }
+    }
+    @media (max-width: 390px) {
+      .card { padding: 22px 17px; }
+      .info { grid-template-columns: 5em minmax(0, 1fr); gap: 8px; }
+    }
   </style>
 </head>
 <body>
-  <header class="top"><div class="eyebrow">第63回 熊工定期演奏会 特別企画</div><h1>小・中・高校生 ゲネプロ無料見学</h1><p>本番直前の演奏や舞台づくりを見学しませんか？</p></header>
-  <main>
-    <section class="card" aria-label="開催概要">
-      <h2>開催概要</h2>
+  <header class="hero">
+    <div class="hero-content">
+      <p class="event-label">第63回 熊工定期演奏会 特別企画</p>
+      <h1>サンタの旅</h1>
+      <p class="hero-subtitle">小・中・高校生 ゲネプロ無料見学</p>
+      <time class="event-date" datetime="2027-01-16">2027年1月16日（土）</time>
+      <a class="hero-link" id="applicationLink" href="#emailStage">事前申込みへ <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-art">
+      <img class="hero-image" src="./santa-journey.webp" alt="" width="1200" height="800" fetchpriority="high">
+    </div>
+  </header>
+  <main class="page">
+    <section class="card overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">開催概要</h2>
       <div class="info"><strong>開催日</strong><span>2027年1月16日（土）</span></div>
       <div class="info"><strong>受付開始</strong><span>10:00／正面受付口</span></div>
       <div class="info"><strong>集合・入場</strong><span>受付後、10:20までにホワイエ（ロビー）へお集まりください。全体説明の後、係員が大ホールへご案内します。</span></div>
@@ -40,7 +256,7 @@
       <p class="warn">見学中は原則として途中退館・再入場できません。トイレ・体調不良・緊急時には係員にお申し出ください。撮影・録音はお控えください。</p>
     </section>
 
-    <section class="card" id="emailStage">
+    <section class="card" id="emailStage" tabindex="-1">
       <h2><span class="step">1</span>メールアドレスの確認</h2>
       <p>高校生を含め、お申し込みは保護者の方が行ってください。メールアドレスに専用リンクを送ります。リンクから申込フォームへ進んでください。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="emailForm">
@@ -54,7 +270,7 @@
       </form>
     </section>
 
-    <section class="card" id="formStage" hidden>
+    <section class="card" id="formStage" tabindex="-1" hidden>
       <h2><span class="step">2</span>見学申込み</h2>
       <p>保護者の方が下記をご入力ください。<br>兄弟姉妹が参加する場合は、１名ずつお申し込みください。</p>
       <form method="post" action="https://script.google.com/macros/s/AKfycbzzRIrM9LWKKLUvDu8y9vkTGXs5bwD8QPKU9-3NlFIZWw9w0K92bw7JfoRjIDKAY58JRA/exec" id="entryForm">
@@ -95,6 +311,7 @@
         document.getElementById('authToken').value = token;
         document.getElementById('emailStage').hidden = true;
         document.getElementById('formStage').hidden = false;
+        document.getElementById('applicationLink').href = '#formStage';
         document.getElementById('formStage').scrollIntoView({block:'start'});
         history.replaceState(null, '', location.pathname + location.search);
       }
